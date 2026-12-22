@@ -232,10 +232,13 @@ __attribute__((visibility("protected"), used)) int x;
 // SYCL-NO-EMBED: llvm-link{{.*}} {{[^ ]*}}.bc {{[^ ]*}}.bc -o
 // SYCL-SOME-NO-EMBED: warning: not all device images for 'igca_30r' with code 'xe-mtl-u' were compiled with --no-offload-embed-virtual-arch; keeping the virtual architecture code
 // SYCL-SOME-NO-EMBED: llvm-link{{.*}} {{[^ ]*}}.bc {{[^ ]*}}.bc -o
+<<<<<<< HEAD
 // An "embed-virtual-arch" value other than 0 or 1, including an empty one, is
 // an error.
 // SYCL-BAD-EMBED: error: invalid 'embed-virtual-arch' value '2' in a device image for 'igca_30r' with code 'xe-mtl-u'
 // SYCL-EMPTY-EMBED: error: invalid 'embed-virtual-arch' value '' in a device image for 'igca_30r' with code 'xe-mtl-u'
+=======
+>>>>>>> 9d920f105e3ae3831b077387dd42e072e5684702
 
 // The replayed extraction of an image without "code" does not also match one
 // with "code" for the same "arch".
